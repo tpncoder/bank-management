@@ -1,11 +1,12 @@
 # Student Management 
-Student Management Project for Thiranex Virtual Internship.
+Bank Management Project for Thiranex Virtual Internship.
 
 # Features
 * Interative Menu
-* Add Student
-* Update Student
-* Remove Student
+* Open Account
+* Withdraw Money
+* Deposit Money
+* Check Balance
 * Persistent Storage
 * Input/File validation
 
